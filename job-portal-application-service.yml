@@ -1,7 +1,4 @@
 spring:
-  application:
-    name: job-portal-application-service
-
   datasource:
     url: jdbc:mysql://localhost:3306/job_portal_application
     username: ${DB_USERNAME}
